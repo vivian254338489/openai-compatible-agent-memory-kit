@@ -1,0 +1,25 @@
+{
+  "name": "openai-compatible-agent-memory-kit",
+  "version": "0.1.0",
+  "description": "Local-first agent memory starter for OpenAI-compatible endpoint setup, model routes, prompt preferences, and compatibility notes.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "agent-memory": "src/cli.js"
+  },
+  "scripts": {
+    "check": "node scripts/check.js",
+    "scan:secrets": "node scripts/scan-secrets.js"
+  },
+  "keywords": [
+    "agent-memory",
+    "context-engineering",
+    "coding-agents",
+    "openai-compatible",
+    "base-url",
+    "local-memory"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
